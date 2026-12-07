@@ -1,6 +1,7 @@
-# Wendy Ondigo - AI & Machine Learning Portfolio
+# Wendy Ondigo - Software Engineering & Applied AI
 
-Personal portfolio for public AI/ML coursework and independent prototypes.
+Personal portfolio combining professional software engineering highlights with
+public AI/ML coursework and independent prototypes.
 
 **Website:** https://ondigowendy.github.io/
 
@@ -40,6 +41,10 @@ consent intentionally reduce measured traffic. This site is not a way to
 identify who viewed a GitHub or LinkedIn profile.
 
 ## Public content
+
+Professional experience is described only through high-level role summaries.
+Keep those separate from the public projects: employer implementations are not
+part of this repository, and coursework is not production AI deployment.
 
 Project descriptions distinguish coursework from independent prototypes and link
 to the source notebooks or repository. Keep claims tied to that source, and keep
